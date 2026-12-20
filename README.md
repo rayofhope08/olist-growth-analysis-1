@@ -19,8 +19,8 @@ Oct 2018, CC BY-NC-SA 4.0. Data is not included in this repo.
 - Orders grew through 2017 and flattened in 2018; 2016 data is too sparse to read trends from
 
 ## Dashboard
-![Dashboard page 1](dashboard_page1.png)
-![Dashboard page 2](dashboard_page2.png)
+![Dashboard page 1](Screenshot 2026-12-20 153517.png)
+![Dashboard page 2]()
 
 ## Proposed experiment (not run)
 A time-limited voucher sent 7 days after delivery, tested against no voucher,
